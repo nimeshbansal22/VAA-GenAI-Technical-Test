@@ -1,0 +1,268 @@
+{
+  "total_queries": 16,
+  "successful_evaluations": 16,
+  "average_confidence": 0.433,
+  "average_groundedness": 0.714,
+  "average_relevance": 0.602,
+  "average_citation_accuracy": 0.458,
+  "average_completeness": 0.991,
+  "average_overall_score": 0.684,
+  "detailed_results": [
+    {
+      "query": "What is the baggage allowance for economy class?",
+      "answer": "According to baggage_001, for international flights, Economy passengers are allowed one checked bag up to 23kg (50lbs) and one carry-on bag up to 8kg (17lbs).",
+      "sources": [
+        "baggage_001",
+        "baggage_002",
+        "meals_001"
+      ],
+      "confidence": 0.531,
+      "groundedness": 0.88,
+      "relevance": 0.55,
+      "citation_accuracy": 0.667,
+      "completeness": 1.0,
+      "retrieved_chunks": 3,
+      "overall_score": 0.762
+    },
+    {
+      "query": "How much does excess baggage cost?",
+      "answer": "Excess baggage charges depend on the type of excess. Additional bags cost \u00a365 per bag for domestic flights and \u00a395 per bag for international flights (baggage_002). Overweight bags (23-32kg) cost \u00a365 extra, while oversized bags incur a \u00a3165 charge (baggage_002).",
+      "sources": [
+        "baggage_002",
+        "baggage_001",
+        "seating_001"
+      ],
+      "confidence": 0.645,
+      "groundedness": 0.9,
+      "relevance": 0.75,
+      "citation_accuracy": 0.667,
+      "completeness": 1.0,
+      "retrieved_chunks": 3,
+      "overall_score": 0.828
+    },
+    {
+      "query": "What are the weight limits for checked bags?",
+      "answer": "According to baggage_001, the weight limits for checked bags on international flights are as follows:\n- Economy passengers: One checked bag up to 23kg (50lbs)\n- Premium Economy passengers: Two checked bags up to 23kg each\n- Upper Class passengers: Three checked bags up to 32kg each",
+      "sources": [
+        "baggage_001",
+        "baggage_002",
+        "checkin_001"
+      ],
+      "confidence": 0.502,
+      "groundedness": 0.85,
+      "relevance": 0.65,
+      "citation_accuracy": 0.667,
+      "completeness": 0.85,
+      "retrieved_chunks": 3,
+      "overall_score": 0.753
+    },
+    {
+      "query": "Can I change my flight booking?",
+      "answer": "Yes, you can change your flight booking. Flight changes are permitted up to 24 hours before departure. Economy tickets incur a \u00a350 change fee plus any fare difference. Premium Economy and Upper Class tickets can be changed without fees, subject to availability (Source 1: booking_001).",
+      "sources": [
+        "booking_001",
+        "booking_002",
+        "loyalty_001"
+      ],
+      "confidence": 0.474,
+      "groundedness": 0.7,
+      "relevance": 0.65,
+      "citation_accuracy": 0.667,
+      "completeness": 1.0,
+      "retrieved_chunks": 3,
+      "overall_score": 0.738
+    },
+    {
+      "query": "What is the cancellation policy?",
+      "answer": "According to [Source 1: booking_002], bookings can be cancelled within 24 hours of purchase for a full refund. After 24 hours, cancellation fees apply: Economy \u00a3100, Premium Economy \u00a350, Upper Class no fee. Refunds are processed to the original payment method within 7-10 business days.",
+      "sources": [
+        "booking_002",
+        "contact_001",
+        "assistance_001"
+      ],
+      "confidence": 0.372,
+      "groundedness": 0.914,
+      "relevance": 0.5,
+      "citation_accuracy": 0.333,
+      "completeness": 1.0,
+      "retrieved_chunks": 3,
+      "overall_score": 0.691
+    },
+    {
+      "query": "How much does it cost to change a flight?",
+      "answer": "According to booking_001, the cost to change a flight depends on the ticket type. Economy tickets incur a \u00a350 change fee plus any fare difference. Premium Economy and Upper Class tickets can be changed without fees, subject to availability.",
+      "sources": [
+        "booking_001",
+        "seating_001",
+        "baggage_002"
+      ],
+      "confidence": 0.572,
+      "groundedness": 0.7,
+      "relevance": 0.833,
+      "citation_accuracy": 0.333,
+      "completeness": 1.0,
+      "retrieved_chunks": 3,
+      "overall_score": 0.726
+    },
+    {
+      "query": "When does online check-in open?",
+      "answer": "Online check-in opens 24 hours before departure, as stated in [Source 1: checkin_001].",
+      "sources": [
+        "checkin_001",
+        "checkin_002",
+        "contact_001"
+      ],
+      "confidence": 0.534,
+      "groundedness": 0.8,
+      "relevance": 0.5,
+      "citation_accuracy": 0.667,
+      "completeness": 1.0,
+      "retrieved_chunks": 3,
+      "overall_score": 0.723
+    },
+    {
+      "query": "What do I need for airport check-in?",
+      "answer": "For airport check-in, you will need a valid passport or ID, booking confirmation, and any required visas. Airport check-in counters open 3 hours before international flights and 2 hours before domestic flights. Check-in closes 60 minutes before domestic flights and 90 minutes before international flights (Source 1: checkin_002).",
+      "sources": [
+        "checkin_002",
+        "checkin_001",
+        "covid_001"
+      ],
+      "confidence": 0.565,
+      "groundedness": 0.8,
+      "relevance": 0.65,
+      "citation_accuracy": 0.667,
+      "completeness": 1.0,
+      "retrieved_chunks": 3,
+      "overall_score": 0.768
+    },
+    {
+      "query": "Can I get a mobile boarding pass?",
+      "answer": "Yes, you can get a mobile boarding pass. Online check-in allows you to download boarding passes, and mobile boarding passes are accepted at all airports (Source 1: checkin_001).",
+      "sources": [
+        "checkin_001",
+        "assistance_001",
+        "seating_001"
+      ],
+      "confidence": 0.371,
+      "groundedness": 0.4,
+      "relevance": 0.65,
+      "citation_accuracy": 0.333,
+      "completeness": 1.0,
+      "retrieved_chunks": 3,
+      "overall_score": 0.582
+    },
+    {
+      "query": "What special meals are available?",
+      "answer": "According to meals_001, special dietary meals such as vegetarian, halal, kosher, and gluten-free meals are available. These meals must be requested 48 hours in advance.",
+      "sources": [
+        "meals_001",
+        "assistance_001",
+        "loyalty_001"
+      ],
+      "confidence": 0.372,
+      "groundedness": 0.7,
+      "relevance": 0.583,
+      "citation_accuracy": 0.333,
+      "completeness": 1.0,
+      "retrieved_chunks": 3,
+      "overall_score": 0.651
+    },
+    {
+      "query": "How do I request special assistance?",
+      "answer": "To request special assistance, such as wheelchair assistance, priority boarding, or help with baggage, you should contact the airline at least 48 hours before your travel (Source 2: assistance_001).",
+      "sources": [
+        "contact_001",
+        "assistance_001",
+        "meals_001"
+      ],
+      "confidence": 0.29,
+      "groundedness": 0.8,
+      "relevance": 0.625,
+      "citation_accuracy": 0.667,
+      "completeness": 1.0,
+      "retrieved_chunks": 3,
+      "overall_score": 0.761
+    },
+    {
+      "query": "What are the Flying Club benefits?",
+      "answer": "Flying Club benefits include earning miles on flights and partner purchases, with different perks based on membership levels. Silver members receive priority check-in and a 25% bonus on miles. Gold members enjoy lounge access and free seat selection. Red members have the highest upgrade priority and maximum bonus miles. Miles earned can be redeemed for flights, upgrades, and partner rewards (Source 1: loyalty_001).",
+      "sources": [
+        "loyalty_001",
+        "meals_001",
+        "assistance_001"
+      ],
+      "confidence": 0.573,
+      "groundedness": 0.6,
+      "relevance": 0.583,
+      "citation_accuracy": 0.333,
+      "completeness": 1.0,
+      "retrieved_chunks": 3,
+      "overall_score": 0.621
+    },
+    {
+      "query": "What is the excess baggage policy and fees?",
+      "answer": "Excess baggage charges apply when you exceed your baggage allowance. For domestic flights, each additional bag costs \u00a365, while for international flights, the charge is \u00a395 per bag. Overweight bags between 23-32kg will incur an extra \u00a365 charge. Bags over 32kg are not accepted. Oversized bags larger than standard dimensions will have a charge of \u00a3165 (Source 1: baggage_002).",
+      "sources": [
+        "baggage_002",
+        "baggage_001",
+        "assistance_001"
+      ],
+      "confidence": 0.578,
+      "groundedness": 0.829,
+      "relevance": 0.75,
+      "citation_accuracy": 0.667,
+      "completeness": 1.0,
+      "retrieved_chunks": 3,
+      "overall_score": 0.807
+    },
+    {
+      "query": "Can I check in online if I'm traveling with an infant?",
+      "answer": "According to [Source 1], if you are traveling with an infant, airport check-in is recommended.",
+      "sources": [
+        "checkin_001",
+        "assistance_001",
+        "checkin_002"
+      ],
+      "confidence": 0.342,
+      "groundedness": 0.0,
+      "relevance": 0.583,
+      "citation_accuracy": 0.0,
+      "completeness": 1.0,
+      "retrieved_chunks": 3,
+      "overall_score": 0.375
+    },
+    {
+      "query": "What's the weather like?",
+      "answer": "I'm sorry, but the provided context does not contain information about the weather. If you have any other questions regarding our airline services, feel free to ask!",
+      "sources": [
+        "meals_001",
+        "seating_001",
+        "baggage_001"
+      ],
+      "confidence": 0.065,
+      "groundedness": 0.6,
+      "relevance": 0.417,
+      "citation_accuracy": 0.0,
+      "completeness": 1.0,
+      "retrieved_chunks": 3,
+      "overall_score": 0.505
+    },
+    {
+      "query": "Tell me about your company",
+      "answer": "According to [Source 1], our airline offers 24/7 customer service with phone support for UK customers at +44 344 874 7747 and for US customers at +1 800 862 8621. Live chat is available on our website and mobile app, and email support typically responds within 24 hours. Social media support is provided on Twitter @VirginAtlantic and Facebook. Additionally, complimentary meals are served on flights over 2 hours, with different meal services based on the travel class, as detailed in [Source 2]. Flying Club membership benefits, outlined in [Source 3], include earning miles on flights and partner purchases, with various perks based on membership level.",
+      "sources": [
+        "contact_001",
+        "meals_001",
+        "loyalty_001"
+      ],
+      "confidence": 0.143,
+      "groundedness": 0.95,
+      "relevance": 0.35,
+      "citation_accuracy": 0.333,
+      "completeness": 1.0,
+      "retrieved_chunks": 3,
+      "overall_score": 0.657
+    }
+  ]
+}
